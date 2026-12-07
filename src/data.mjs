@@ -3,7 +3,7 @@
 
 export const SITE = {
   name: 'The Mowersaurus',
-  url: 'https://www.themowersaurus.com.au',
+  url: 'https://www.mowersaurus.com.au',
   phone: '0459 960 501',
   phoneHref: 'tel:+61459960501',
   phoneIntl: '+61 459 960 501',
