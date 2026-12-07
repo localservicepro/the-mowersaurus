@@ -1,6 +1,6 @@
 # The Mowersaurus website
 
-Rebuild of www.mowersaurus.com.au (previously Wix) as a fast static site. No frameworks and no runtime dependencies: `node build.mjs` writes plain HTML to `dist/` (run `npm install` once first; esbuild minifies the CSS and JS at build time).
+Rebuild of mowersaurus.com.au (previously Wix) as a fast static site. No frameworks and no runtime dependencies: `node build.mjs` writes plain HTML to `dist/` (run `npm install` once first; esbuild minifies the CSS and JS at build time).
 
 ## Commands
 
