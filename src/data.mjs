@@ -128,7 +128,7 @@ export const REEL = {
   name: 'The Mowersaurus highlight reel',
   description: "Real Mowersaurus jobs in Melbourne's north east: mowing, edging, weed spraying, hedge trimming and a wave from the team.",
   duration: 'PT22S',
-  uploadDate: '2026-10-26',
+  uploadDate: '2026-10-26T09:00:00+11:00', // full ISO 8601 with time zone (AEDT), as Search Console requires
   poster: { 1280: '/video/mowersaurus-reel-poster-1280.webp', 640: '/video/mowersaurus-reel-poster-640.webp' },
   loop: {
     720: { webm: '/video/mowersaurus-reel-loop-720.webm', mp4: '/video/mowersaurus-reel-loop-720.mp4' },
