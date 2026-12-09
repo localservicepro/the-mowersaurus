@@ -217,12 +217,12 @@ const gardenPrograms = () => servicePage({
 
 const gardening = () => servicePage({
   key: 'gardening',
-  title: 'Gardener Doncaster | The Mowersaurus',
-  description: 'Need a gardener in Doncaster? Garden tidy-ups, weeding, pruning & hedge trimming by qualified horticulturalists. Fully insured. Get a free quote.',
-  h1: 'Gardener in Doncaster for Weeding, Pruning &amp; Hedging',
+  title: 'Gardener Melbourne North East | Doncaster | The Mowersaurus',
+  description: 'Need a gardener in Melbourne\'s north east? Garden tidy-ups, weeding, pruning & hedge trimming in Doncaster and surrounds by qualified horticulturalists. Get a free quote.',
+  h1: 'Gardener in Melbourne\'s North East for Weeding, Pruning &amp; Hedging',
   lead: 'One-off garden tidy-ups and general gardening for Doncaster and Doncaster East: weeds out, hedges shaped, shrubs pruned, beds cleaned up.',
   heroImg: 'front-lawn-and-clipped-hedge',
-  eyebrow: 'Gardener Doncaster',
+  eyebrow: 'Gardener · Doncaster &amp; surrounds',
   introH: 'A full garden tidy-up, done properly',
   intro: `<p>Sometimes the garden just needs a proper reset. Our gardeners in Doncaster handle the whole job in one go: weeding the beds, pruning shrubs, trimming hedges back into shape and cleaning everything up so you can see the garden again.</p>
 <p>Because we're horticulturalists, we prune with the plant in mind: the right cut, at the right time of year, so it grows back healthier and flowers where it should. Hedges are cut straight and even, and kept off fences, paths and footpaths.</p>

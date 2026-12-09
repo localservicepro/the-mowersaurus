@@ -31,7 +31,7 @@ export default function home() {
   <div class="wrap">
     <div>
       <span class="eyebrow">Lawn care · Garden maintenance<span class="hide-sm"> · Since ${SITE.founded}</span></span>
-      <h1>Lawn Care in Melbourne's North East, Built by Horticulturalists</h1>
+      <h1>Lawn Mowing &amp; Lawn Care in Melbourne's North East, by Horticulturalists</h1>
       <p class="lead">Looking for lawn care in Melbourne that looks after the whole lawn, not just the mow? Our qualified horticulturalists run all-inclusive lawn and garden programs across the north east, from Watsonia North to Doncaster and Templestowe. You pick the result. We handle the rest.</p>
       <div class="btn-row"><a class="btn btn-primary" href="#quote" data-quote-modal>Get a Free Quote</a><a class="btn btn-outline-light" href="${SITE.phoneHref}" data-track="call">${icon('phone')}${SITE.phone}</a></div>
     </div>
@@ -156,8 +156,8 @@ ${ctaBand({ heading: 'Want a lawn like these?', text: `Get a free quote from a q
 `;
   return {
     path: '/',
-    title: 'Lawn Care Melbourne North East | The Mowersaurus',
-    description: 'Lawn care Melbourne homeowners rate 9/10. Horticulturalist-run lawn & garden programs from Watsonia North to Doncaster & Templestowe. Get a free quote.',
+    title: 'Lawn Mowing & Lawn Care Melbourne North East | The Mowersaurus',
+    description: 'Lawn mowing and lawn care across Melbourne\'s north east. Horticulturalist-run mowing, lawn & garden programs from Watsonia North to Doncaster & Templestowe. Get a free quote.',
     body,
     schema: [faqSchema(HOME_FAQ), reelSchema()],
     preload: `<link rel="preload" as="image" href="${REEL.poster[1280]}" imagesrcset="${REEL.poster[640]} 640w, ${REEL.poster[1280]} 1280w" imagesizes="100vw" fetchpriority="high">`,

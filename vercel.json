@@ -2,7 +2,7 @@
   "cleanUrls": false,
   "trailingSlash": true,
   "outputDirectory": "dist",
-  "buildCommand": "node build.mjs && node .salesbrain/tag-analytics.mjs",
+  "buildCommand": "node build.mjs",
   "redirects": [
     {
       "source": "/home",
