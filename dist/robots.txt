@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /thank-you/
 
-Sitemap: https://mowersaurus.com.au/sitemap.xml
+Sitemap: https://www.themowersaurus.com.au/sitemap.xml
